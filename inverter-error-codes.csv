@@ -1,0 +1,6 @@
+brand,code,description,fault_type,notes
+fronius,STATE 514,Power-stage communication failure.,internal,RMA if in warranty
+solaredge,33x,Optimizer communication fault.,internal,RMA if persists
+enphase,GFI TRIPPED,Ground fault interruption triggered.,internal,
+sma,3301,Insulation fault.,internal,
+abb,E031,Insulation resistance low.,internal,
